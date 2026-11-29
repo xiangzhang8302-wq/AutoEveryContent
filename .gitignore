@@ -1,0 +1,7 @@
+.venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+.smoke_test/
+.search_index/
+*.log
